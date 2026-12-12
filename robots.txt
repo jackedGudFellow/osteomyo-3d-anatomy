@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jackedgudfellow.github.io/osteomyo-3d-anatomy/sitemap.xml
